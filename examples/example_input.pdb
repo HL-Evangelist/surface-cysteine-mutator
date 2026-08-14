@@ -1,0 +1,37 @@
+HEADER    SYNTHETIC SOFTWARE TEST STRUCTURE
+TITLE     MINIMAL COORDINATE SET FOR SURFACE-CYSTEINE-MUTATOR DEMO
+REMARK    THIS FILE IS SYNTHETIC AND NOT BIOLOGICALLY MEANINGFUL
+ATOM      1  N   ALA A   1       0.000   0.000   0.000  1.00 20.00           N
+ATOM      2  CA  ALA A   1       1.450   0.000   0.000  1.00 20.00           C
+ATOM      3  C   ALA A   1       2.050   1.400   0.000  1.00 20.00           C
+ATOM      4  O   ALA A   1       1.450   2.450   0.000  1.00 20.00           O
+ATOM      5  CB  ALA A   1       1.950  -0.750  -1.250  1.00 20.00           C
+ATOM      6  N   CYS A   2       3.300   1.450   0.000  1.00 20.00           N
+ATOM      7  CA  CYS A   2       4.000   2.750   0.000  1.00 20.00           C
+ATOM      8  C   CYS A   2       5.500   2.550   0.000  1.00 20.00           C
+ATOM      9  O   CYS A   2       6.100   1.500   0.000  1.00 20.00           O
+ATOM     10  CB  CYS A   2       3.450   3.600  -1.150  1.00 20.00           C
+ATOM     11  SG  CYS A   2       3.950   5.300  -1.200  1.00 20.00           S
+ATOM     12  N   GLY A   3       6.100   3.600   0.000  1.00 20.00           N
+ATOM     13  CA  GLY A   3       7.500   3.550   0.000  1.00 20.00           C
+ATOM     14  C   GLY A   3       8.050   4.950   0.000  1.00 20.00           C
+ATOM     15  O   GLY A   3       7.400   5.950   0.000  1.00 20.00           O
+ATOM     16  N   SER A   4       9.300   5.000   0.000  1.00 20.00           N
+ATOM     17  CA  SER A   4       9.950   6.300   0.000  1.00 20.00           C
+ATOM     18  C   SER A   4      11.450   6.100   0.000  1.00 20.00           C
+ATOM     19  O   SER A   4      12.050   5.050   0.000  1.00 20.00           O
+ATOM     20  CB  SER A   4       9.400   7.150  -1.150  1.00 20.00           C
+ATOM     21  OG  SER A   4       9.850   8.450  -1.150  1.00 20.00           O
+ATOM     22  N   CYS A   5      12.050   7.150   0.000  1.00 20.00           N
+ATOM     23  CA  CYS A   5      13.450   7.100   0.000  1.00 20.00           C
+ATOM     24  C   CYS A   5      14.000   8.500   0.000  1.00 20.00           C
+ATOM     25  O   CYS A   5      13.350   9.500   0.000  1.00 20.00           O
+ATOM     26  CB  CYS A   5      14.050   6.250  -1.150  1.00 20.00           C
+ATOM     27  SG  CYS A   5      15.850   6.250  -1.200  1.00 20.00           S
+ATOM     28  N   ALA A   6      15.250   8.550   0.000  1.00 20.00           N
+ATOM     29  CA  ALA A   6      15.900   9.850   0.000  1.00 20.00           C
+ATOM     30  C   ALA A   6      17.400   9.650   0.000  1.00 20.00           C
+ATOM     31  O   ALA A   6      18.000   8.600   0.000  1.00 20.00           O
+ATOM     32  CB  ALA A   6      15.350  10.700  -1.150  1.00 20.00           C
+TER
+END

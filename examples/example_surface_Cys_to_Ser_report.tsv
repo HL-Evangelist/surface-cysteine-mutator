@@ -1,0 +1,3 @@
+chain	residue_number	insertion_code	SASA_A2	relative_SASA	disulfide	mutated
+A	2		133.92	0.802	no	yes
+A	5		113.89	0.682	no	yes
